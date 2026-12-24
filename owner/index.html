@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Owner login | Saurav Biraji</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;background:radial-gradient(ellipse at 75% 36%,#2b1657,transparent 53%),linear-gradient(#090719,#171033);color:#f8f5ff;font:1rem/1.6 "Segoe UI",sans-serif;display:grid;place-items:center;padding:24px}
+main{width:min(890px,100%)}a{color:#cdb4ff;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid white;outline-offset:5px}
+.brand{font:bold 1.45rem Consolas,monospace;color:white;text-decoration:none}.brand span{color:#bd92ff}
+section{display:grid;grid-template-columns:1.35fr 1fr;gap:42px;align-items:center;padding:clamp(24px,5vw,54px);margin:22px 0;background:#121027e8;border:1px solid #463668;border-radius:24px;box-shadow:0 25px 85px #0004}
+h1,h2,p{margin:0}h1{font-size:clamp(2.1rem,5vw,3rem);letter-spacing:-.05em;line-height:1.15}h2{font-size:1.2rem}p{color:#c8c2dc;margin:14px 0}aside{text-align:center}img{display:block;margin:16px auto;width:min(100%,208px);height:auto;border-radius:12px;box-shadow:0 0 32px #a260ff35}aside p,details{font-size:.93rem}aside p{margin-bottom:0}
+.btn{display:block;text-decoration:none;text-align:center;background:linear-gradient(115deg,#8250f6,#7133dc);color:white;padding:13px 15px;border-radius:10px;font-weight:600;margin:22px 0 12px;border:1px solid #9860ff}
+.btn:hover{filter:brightness(1.15)}summary{cursor:pointer;color:#cdb4ff}details{margin-top:22px}button{background:none;border:0;text-decoration:underline;color:#cdb4ff;cursor:pointer;font:inherit;text-underline-offset:4px;padding:8px}
+footer{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#aea6ca}footer span{font-family:Consolas,monospace}
+@media(max-width:720px){body{padding:18px}section{grid-template-columns:1fr;gap:26px}aside{border-top:1px solid #41345f;padding-top:22px}img{width:176px}}
+</style>
+</head>
+<body>
+<main>
+<a class="brand" href="/">Saurav<span>.dev</span></a>
+<section>
+<div>
+<h1>Owner login</h1>
+<p>Sign in with the ChatGPT account linked to your designated Gmail address. Then choose <strong>Edit portfolio</strong> or <strong>Inbox</strong>.</p>
+<a class="btn" target="_top" href="https://orbit-cs-portfolio-d7kv4.savoryraisin16.chatgpt.site/signin-with-chatgpt?return_to=%2F%3Fowner%3D1">Sign in with ChatGPT</a>
+<a target="_top" href="https://orbit-cs-portfolio-d7kv4.savoryraisin16.chatgpt.site/?owner=1">Already signed in? Open owner controls</a>
+<details><summary>Signed in to a different account?</summary>
+<p>Only the owner account can edit the site or read messages. Sign out of the portfolio, then choose the owner account when you sign in again.</p>
+<a target="_top" href="https://orbit-cs-portfolio-d7kv4.savoryraisin16.chatgpt.site/signout-with-chatgpt?return_to=%2F">Sign out of the portfolio</a>
+</details>
+</div>
+<aside><h2>Open on another device</h2>
+<img src="login.png" alt="Scan to open sauravbiraji.com.np/owner/ on a phone" width="574" height="574">
+<p>Scan with your camera, then sign in on that device.</p>
+<button type="button" id="copy" hidden>Copy login link</button><div role="status"></div>
+</aside>
+</section>
+<footer><a href="/">Back to portfolio</a><span>sauravbiraji.com.np/owner/</span></footer>
+</main>
+<script>
+const btn=document.querySelector('#copy')
+if(navigator.clipboard){
+ btn.hidden=false
+ btn.onclick=async()=>{
+  const status=document.querySelector('[role=status]')
+  try{await navigator.clipboard.writeText('https://sauravbiraji.com.np/owner/');status.textContent='Login link copied.'}
+  catch{status.textContent='Copy the address from your browser.'}
+ }
+}
+</script></body></html>
+
