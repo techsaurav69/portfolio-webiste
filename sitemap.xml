@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sauravbiraji.com.np/</loc></url>
+  <url><loc>https://sauravbiraji.com.np/about/</loc></url>
+  <url><loc>https://sauravbiraji.com.np/projects/</loc></url>
+  <url><loc>https://sauravbiraji.com.np/contact/</loc></url>
+  <url><loc>https://sauravbiraji.com.np/blog/</loc></url>
+  <url><loc>https://sauravbiraji.com.np/projects/crisisgrid/</loc></url>
+  <url><loc>https://sauravbiraji.com.np/projects/orbit-portfolio/</loc></url>
+  <url><loc>https://sauravbiraji.com.np/blog/nearby-resources-postgis/</loc></url>
+  <url><loc>https://sauravbiraji.com.np/blog/react-static-html/</loc></url>
 </urlset>
